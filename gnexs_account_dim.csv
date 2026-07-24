@@ -1,0 +1,6 @@
+account_code,account_name,account_type,group_name
+1111,Tien mat tai quy,Asset,Tien va tuong duong tien
+1121,TGNH Vietinbank,Asset,Tien va tuong duong tien
+131,Phai thu khach hang,Asset,Phai thu
+331,Phai tra nguoi ban,Liability,Phai tra
+511,Doanh thu ban hang,Revenue,Doanh thu
